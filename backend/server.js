@@ -3,6 +3,7 @@ import dotenv from "dotenv";
 import cors from "cors";
 import mongoose from "mongoose";
 import connectDB from "./config/db.js";
+import authRoutes from "./routes/authRoutes.js";
 
 dotenv.config();
 
@@ -17,6 +18,9 @@ app.use(cors({
 }));
 
 app.use(express.json());
+
+// Routes
+app.use("/api/auth", authRoutes);
 
 // Root route
 app.get("/", (req, res) => {
