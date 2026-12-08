@@ -23,6 +23,8 @@ import { useAuth } from "../../context/AuthContext";
 
 import { getNavigation } from "../../config/navigation";
 
+import ThemeToggle from "../landing/ThemeToggle";
+
 function DashboardHeader({
   onMenuClick,
   isSidebarOpen,
@@ -327,6 +329,9 @@ function DashboardHeader({
             <Search size={22} />
 
           </button>
+
+          {/* Theme Toggle */}
+           <ThemeToggle />
 
           {/* Notifications */}
           <div className="relative">
